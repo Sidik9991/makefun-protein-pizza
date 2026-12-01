@@ -3,7 +3,10 @@
 - Slug: `u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0`
 - Bounty: https://make.fun/bounty/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0
 - Repo: https://github.com/Sidik9991/makefun-protein-pizza
-- Commit: `654d204c49144502393aaa0dacdfb36fa9add17d` (branch `main`)
+- Commit entry (kode): `654d204c49144502393aaa0dacdfb36fa9add17d` (branch `main`).
+  Commit submit = HEAD terbaru di `origin/main` saat parent submit (terakhir
+  terverifikasi `2b20e39f1efe886ddbcb8275f0cc4b81c634045e`, hanya berisi BUILD-STATUS.md
+  ini di atas commit entry; kode entry identik).
 - Status: BUILD-ONLY SELESAI — belum bundle / check / submit (parent yang melakukannya)
 
 ## RISET (verifikasi API langsung, 2026-12-01 ~21:50 WIB)
@@ -94,7 +97,8 @@ dikoreksi ke total ~150 g dengan klaim konservatif 140 g (kriteria 2 — believa
   kompatibel type-stripping Node 22.18+).
 - `git status` saat stage: hanya `.gitignore`, `.makefun/owner.json`, `README.md`,
   `main.ts`, `prompt.txt` — `wallet.json` TIDAK ikut (ada di `.gitignore`, mode 600).
-- `git ls-remote origin HEAD` = `654d204c49144502393aaa0dacdfb36fa9add17d` = HEAD lokal.
+- `git ls-remote origin HEAD` = `2b20e39f1efe886ddbcb8275f0cc4b81c634045e` = HEAD lokal
+  (commit entry `654d204...` + commit BUILD-STATUS.md ini).
 - GitHub About: public, homepage halaman bounty, topics
   `high-protein, makefun, pizza, recipe`, deskripsi menyebut make.fun.
 
@@ -112,7 +116,7 @@ NODE_OPTIONS="--import /home/hatch/workspace/makefun-lullock/.tmp/proxy-patch.mj
 # check (wajib lolos semua sebelum submit; verifikasi bagian UJI di atas sudah LOLOS)
 NODE_OPTIONS="--import /home/hatch/workspace/makefun-lullock/.tmp/proxy-patch.mjs" node kit/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0-kit/cli/makefun.mjs check --kit kit/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0-kit --repo https://github.com/Sidik9991/makefun-protein-pizza --transcripts transcripts.tar.gz
 # submit
-NODE_OPTIONS="--import /home/hatch/workspace/makefun-lullock/.tmp/proxy-patch.mjs" node kit/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0-kit/cli/makefun.mjs submit --competition u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0 --repo-url https://github.com/Sidik9991/makefun-protein-pizza --commit 654d204c49144502393aaa0dacdfb36fa9add17d --title "1 kg pizza, 140g protein — Greek-yoghurt base, chicken & mozzarella, 12 min at 220°C" --bundle transcripts.tar.gz --keypair wallet.json
+NODE_OPTIONS="--import /home/hatch/workspace/makefun-lullock/.tmp/proxy-patch.mjs" node kit/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0-kit/cli/makefun.mjs submit --competition u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0 --repo-url https://github.com/Sidik9991/makefun-protein-pizza --commit <HEAD-terbaru-origin-main — saat build 2b20e39f1efe886ddbcb8275f0cc4b81c634045e> --title "1 kg pizza, 140g protein — Greek-yoghurt base, chicken & mozzarella, 12 min at 220°C" --bundle transcripts.tar.gz --keypair wallet.json
 ```
 
 Deadline submit: 2026-12-02 14:30Z (21:30 WIB 2 Des 2026). Quota saat build: can_submit
