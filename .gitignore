@@ -1,0 +1,6 @@
+wallet.json
+.tmp/
+kit/
+transcripts.tar.gz
+*.log
+node_modules/
